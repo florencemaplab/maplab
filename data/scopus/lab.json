@@ -1,14 +1,14 @@
 {
   "slug": "lab",
   "name": "MAPLab",
-  "generated_at": "2026-11-28T11:46:45Z",
+  "generated_at": "2026-11-29T11:58:03Z",
   "source": "Shared BibTeX generated from Scopus Search; keyword cloud generated from publication titles",
   "title_based_keywords": true,
   "abstracts_used": false,
   "keywords": [
     {
       "text": "numerosity",
-      "value": 57
+      "value": 58
     },
     {
       "text": "visual",
@@ -48,7 +48,7 @@
     },
     {
       "text": "cortical",
-      "value": 14
+      "value": 15
     },
     {
       "text": "cortex",
@@ -294,8 +294,8 @@
         "name": "Giovanni Anobile",
         "type": "lab",
         "category": "",
-        "documents": 66,
-        "total_link_strength": 236,
+        "documents": 70,
+        "total_link_strength": 251,
         "cluster": 0
       },
       {
@@ -303,8 +303,8 @@
         "name": "Roberto Arrighi",
         "type": "lab",
         "category": "",
-        "documents": 76,
-        "total_link_strength": 263,
+        "documents": 78,
+        "total_link_strength": 269,
         "cluster": 0
       },
       {
@@ -312,17 +312,17 @@
         "name": "Alessandro Benedetto",
         "type": "lab",
         "category": "",
-        "documents": 26,
-        "total_link_strength": 99,
-        "cluster": 1
+        "documents": 27,
+        "total_link_strength": 101,
+        "cluster": 0
       },
       {
         "id": "elisa-castaldi",
         "name": "Elisa Castaldi",
         "type": "lab",
         "category": "",
-        "documents": 46,
-        "total_link_strength": 232,
+        "documents": 47,
+        "total_link_strength": 238,
         "cluster": 0
       },
       {
@@ -330,9 +330,9 @@
         "name": "Giuseppe de Vito",
         "type": "lab",
         "category": "",
-        "documents": 33,
-        "total_link_strength": 243,
-        "cluster": 2
+        "documents": 34,
+        "total_link_strength": 253,
+        "cluster": 1
       },
       {
         "id": "michela-delviva",
@@ -341,7 +341,7 @@
         "category": "",
         "documents": 27,
         "total_link_strength": 73,
-        "cluster": 3
+        "cluster": 2
       },
       {
         "id": "raffaele-mazziotti",
@@ -350,7 +350,7 @@
         "category": "",
         "documents": 39,
         "total_link_strength": 345,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "serena-castellotti",
@@ -359,7 +359,7 @@
         "category": "",
         "documents": 20,
         "total_link_strength": 61,
-        "cluster": 3
+        "cluster": 2
       },
       {
         "id": "irene-burgio",
@@ -377,7 +377,7 @@
         "category": "",
         "documents": 30,
         "total_link_strength": 271,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:lupori:l",
@@ -386,15 +386,15 @@
         "category": "",
         "documents": 21,
         "total_link_strength": 211,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:burr:d",
         "name": "David C. Burr",
         "type": "external",
         "category": "",
-        "documents": 62,
-        "total_link_strength": 197,
+        "documents": 63,
+        "total_link_strength": 200,
         "cluster": 0
       },
       {
@@ -404,7 +404,7 @@
         "category": "",
         "documents": 22,
         "total_link_strength": 184,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:putignano:e",
@@ -413,7 +413,7 @@
         "category": "",
         "documents": 13,
         "total_link_strength": 152,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:sagona:g",
@@ -422,7 +422,7 @@
         "category": "",
         "documents": 15,
         "total_link_strength": 146,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:turrini:l",
@@ -431,7 +431,7 @@
         "category": "",
         "documents": 16,
         "total_link_strength": 132,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:vanzi:f",
@@ -440,15 +440,15 @@
         "category": "",
         "documents": 14,
         "total_link_strength": 123,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:cicchini:g",
         "name": "Guido Marco Cicchini",
         "type": "external",
         "category": "",
-        "documents": 34,
-        "total_link_strength": 115,
+        "documents": 36,
+        "total_link_strength": 122,
         "cluster": 0
       },
       {
@@ -458,7 +458,7 @@
         "category": "",
         "documents": 10,
         "total_link_strength": 108,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:silvestri:l",
@@ -467,7 +467,7 @@
         "category": "",
         "documents": 10,
         "total_link_strength": 98,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:cioni:g",
@@ -476,7 +476,16 @@
         "category": "",
         "documents": 12,
         "total_link_strength": 90,
-        "cluster": 1
+        "cluster": 3
+      },
+      {
+        "id": "co:tinelli:f",
+        "name": "Francesca Tinelli",
+        "type": "external",
+        "category": "",
+        "documents": 16,
+        "total_link_strength": 87,
+        "cluster": 0
       },
       {
         "id": "co:morrone:m",
@@ -494,7 +503,7 @@
         "category": "",
         "documents": 9,
         "total_link_strength": 86,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:sancataldo:g",
@@ -503,7 +512,7 @@
         "category": "",
         "documents": 8,
         "total_link_strength": 86,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:tognini:p",
@@ -512,7 +521,7 @@
         "category": "",
         "documents": 7,
         "total_link_strength": 86,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:pedone:a",
@@ -542,22 +551,22 @@
         "cluster": 0
       },
       {
-        "id": "co:tinelli:f",
-        "name": "Francesca Tinelli",
-        "type": "external",
-        "category": "",
-        "documents": 15,
-        "total_link_strength": 83,
-        "cluster": 0
-      },
-      {
         "id": "co:tiso:n",
         "name": "Natascia Tiso",
         "type": "external",
         "category": "",
         "documents": 8,
         "total_link_strength": 83,
-        "cluster": 2
+        "cluster": 1
+      },
+      {
+        "id": "co:piazza:v",
+        "name": "Vincenzo Piazza",
+        "type": "external",
+        "category": "",
+        "documents": 13,
+        "total_link_strength": 78,
+        "cluster": 1
       },
       {
         "id": "co:grippo:a",
@@ -629,16 +638,7 @@
         "category": "",
         "documents": 5,
         "total_link_strength": 73,
-        "cluster": 1
-      },
-      {
-        "id": "co:piazza:v",
-        "name": "Vincenzo Piazza",
-        "type": "external",
-        "category": "",
-        "documents": 12,
-        "total_link_strength": 68,
-        "cluster": 2
+        "cluster": 3
       },
       {
         "id": "co:fainardi:e",
@@ -656,7 +656,7 @@
         "category": "",
         "documents": 4,
         "total_link_strength": 60,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:campagnaro:l",
@@ -674,7 +674,7 @@
         "category": "",
         "documents": 6,
         "total_link_strength": 58,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:viglione:a",
@@ -683,7 +683,7 @@
         "category": "",
         "documents": 8,
         "total_link_strength": 57,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:napoli:d",
@@ -692,7 +692,7 @@
         "category": "",
         "documents": 5,
         "total_link_strength": 57,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:carrara:f",
@@ -701,7 +701,16 @@
         "category": "",
         "documents": 7,
         "total_link_strength": 56,
-        "cluster": 1
+        "cluster": 3
+      },
+      {
+        "id": "co:petrizzo:i",
+        "name": "Irene Petrizzo",
+        "type": "external",
+        "category": "",
+        "documents": 15,
+        "total_link_strength": 55,
+        "cluster": 0
       },
       {
         "id": "co:moscoso:p",
@@ -719,7 +728,7 @@
         "category": "",
         "documents": 6,
         "total_link_strength": 54,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:ciofani:g",
@@ -728,7 +737,7 @@
         "category": "",
         "documents": 7,
         "total_link_strength": 53,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:battini:r",
@@ -737,7 +746,7 @@
         "category": "",
         "documents": 5,
         "total_link_strength": 53,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:mullenbroich:c",
@@ -746,7 +755,7 @@
         "category": "",
         "documents": 5,
         "total_link_strength": 51,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:capelli:f",
@@ -758,22 +767,13 @@
         "cluster": 0
       },
       {
-        "id": "co:petrizzo:i",
-        "name": "Irene Petrizzo",
-        "type": "external",
-        "category": "",
-        "documents": 13,
-        "total_link_strength": 48,
-        "cluster": 0
-      },
-      {
         "id": "co:guzzetta:a",
         "name": "Andrea Guzzetta",
         "type": "external",
         "category": "",
         "documents": 6,
         "total_link_strength": 47,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:marchi:v",
@@ -782,7 +782,7 @@
         "category": "",
         "documents": 5,
         "total_link_strength": 47,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:fornetto:c",
@@ -791,7 +791,7 @@
         "category": "",
         "documents": 4,
         "total_link_strength": 46,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:fanelli:d",
@@ -800,7 +800,7 @@
         "category": "",
         "documents": 4,
         "total_link_strength": 45,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:samad:m",
@@ -809,7 +809,7 @@
         "category": "",
         "documents": 3,
         "total_link_strength": 45,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:maduli:g",
@@ -863,7 +863,7 @@
         "category": "",
         "documents": 3,
         "total_link_strength": 40,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:bianchi:a",
@@ -881,7 +881,7 @@
         "category": "",
         "documents": 4,
         "total_link_strength": 39,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:totaro:v",
@@ -890,7 +890,7 @@
         "category": "",
         "documents": 4,
         "total_link_strength": 38,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:marino:a",
@@ -899,7 +899,7 @@
         "category": "",
         "documents": 4,
         "total_link_strength": 37,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:cellerino:a",
@@ -908,7 +908,7 @@
         "category": "",
         "documents": 3,
         "total_link_strength": 37,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:bagnoli:s",
@@ -917,7 +917,7 @@
         "category": "",
         "documents": 3,
         "total_link_strength": 37,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:conti:e",
@@ -926,7 +926,7 @@
         "category": "",
         "documents": 4,
         "total_link_strength": 36,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:mazzamuto:g",
@@ -935,7 +935,7 @@
         "category": "",
         "documents": 3,
         "total_link_strength": 36,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:sacconi:l",
@@ -944,7 +944,7 @@
         "category": "",
         "documents": 3,
         "total_link_strength": 36,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:cornuti:s",
@@ -953,7 +953,7 @@
         "category": "",
         "documents": 3,
         "total_link_strength": 36,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:montcel:b",
@@ -1007,7 +1007,7 @@
         "category": "",
         "documents": 5,
         "total_link_strength": 35,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:sorelli:m",
@@ -1016,7 +1016,7 @@
         "category": "",
         "documents": 5,
         "total_link_strength": 33,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:mattoli:v",
@@ -1025,7 +1025,7 @@
         "category": "",
         "documents": 5,
         "total_link_strength": 33,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:marchetti:m",
@@ -1034,7 +1034,7 @@
         "category": "",
         "documents": 4,
         "total_link_strength": 33,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:cappello:v",
@@ -1043,7 +1043,7 @@
         "category": "",
         "documents": 4,
         "total_link_strength": 32,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:grasso:p",
@@ -1070,7 +1070,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 30,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:tozzini:e",
@@ -1079,7 +1079,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 30,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:kwok:j",
@@ -1088,7 +1088,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 30,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:kirkpartick:j",
@@ -1097,7 +1097,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 30,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:mazzolai:b",
@@ -1106,7 +1106,7 @@
         "category": "",
         "documents": 4,
         "total_link_strength": 29,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:gennaro:c",
@@ -1115,7 +1115,7 @@
         "category": "",
         "documents": 3,
         "total_link_strength": 28,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:scaffei:e",
@@ -1124,7 +1124,7 @@
         "category": "",
         "documents": 3,
         "total_link_strength": 28,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:magnan:c",
@@ -1133,7 +1133,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 28,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:eger:e",
@@ -1151,7 +1151,7 @@
         "category": "",
         "documents": 4,
         "total_link_strength": 25,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:alessandri:m",
@@ -1160,7 +1160,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 25,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:farini:a",
@@ -1196,7 +1196,7 @@
         "category": "",
         "documents": 4,
         "total_link_strength": 23,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:mascaro:a",
@@ -1205,7 +1205,7 @@
         "category": "",
         "documents": 4,
         "total_link_strength": 23,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:berardi:n",
@@ -1214,7 +1214,7 @@
         "category": "",
         "documents": 3,
         "total_link_strength": 23,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:fuchs:c",
@@ -1223,7 +1223,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 23,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:ciani:e",
@@ -1232,7 +1232,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 23,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:calugi:f",
@@ -1241,7 +1241,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 23,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:silingardi:d",
@@ -1250,7 +1250,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 22,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:binda:p",
@@ -1268,7 +1268,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 21,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:carmassi:c",
@@ -1277,7 +1277,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 21,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:ciampi:l",
@@ -1286,7 +1286,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 21,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:calderoni:s",
@@ -1295,7 +1295,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 21,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:costanzo:v",
@@ -1304,7 +1304,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 21,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:gori:b",
@@ -1352,6 +1352,15 @@
         "cluster": 0
       },
       {
+        "id": "co:bartoli:m",
+        "name": "Mariaelisa Bartoli",
+        "type": "external",
+        "category": "",
+        "documents": 4,
+        "total_link_strength": 20,
+        "cluster": 0
+      },
+      {
         "id": "co:togoli:i",
         "name": "Irene Togoli",
         "type": "external",
@@ -1376,7 +1385,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 19,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:giannoni:l",
@@ -1403,7 +1412,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 18,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:verde:l",
@@ -1412,7 +1421,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 18,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:piazza:m",
@@ -1430,7 +1439,7 @@
         "category": "",
         "documents": 5,
         "total_link_strength": 17,
-        "cluster": 3
+        "cluster": 2
       },
       {
         "id": "co:dell osso:l",
@@ -1439,7 +1448,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 17,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:raspanti:a",
@@ -1448,7 +1457,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 17,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:nocentini:a",
@@ -1457,7 +1466,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 17,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:marcantoni:a",
@@ -1466,7 +1475,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 17,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:gurgone:a",
@@ -1475,7 +1484,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 17,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:supuran:c",
@@ -1484,7 +1493,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 17,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:comai:d",
@@ -1493,7 +1502,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 17,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:visocchi:e",
@@ -1511,7 +1520,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 17,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:chiantia:g",
@@ -1520,7 +1529,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 17,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:giustetto:m",
@@ -1529,7 +1538,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 17,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:morello:n",
@@ -1538,7 +1547,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 17,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:pizzo:r",
@@ -1547,7 +1556,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 17,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:gnavi:s",
@@ -1556,7 +1565,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 17,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:tola:s",
@@ -1574,7 +1583,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 17,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:gori:m",
@@ -1595,22 +1604,13 @@
         "cluster": 0
       },
       {
-        "id": "co:bartoli:m",
-        "name": "Mariaelisa Bartoli",
-        "type": "external",
-        "category": "",
-        "documents": 3,
-        "total_link_strength": 16,
-        "cluster": 0
-      },
-      {
         "id": "co:canta:a",
         "name": "Annalisa Canta",
         "type": "external",
         "category": "",
         "documents": 2,
         "total_link_strength": 16,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:bonanni:e",
@@ -1619,7 +1619,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 16,
-        "cluster": 1
+        "cluster": 0
       },
       {
         "id": "co:turco:f",
@@ -1628,7 +1628,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 16,
-        "cluster": 1
+        "cluster": 0
       },
       {
         "id": "co:marmiroli:p",
@@ -1637,7 +1637,16 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 16,
-        "cluster": 2
+        "cluster": 1
+      },
+      {
+        "id": "co:cecchi:r",
+        "name": "Roberta Cecchi",
+        "type": "external",
+        "category": "",
+        "documents": 2,
+        "total_link_strength": 16,
+        "cluster": 1
       },
       {
         "id": "co:de luca:d",
@@ -1646,7 +1655,7 @@
         "category": "",
         "documents": 3,
         "total_link_strength": 15,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:montagni:e",
@@ -1655,7 +1664,7 @@
         "category": "",
         "documents": 3,
         "total_link_strength": 15,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:moccia:s",
@@ -1664,7 +1673,7 @@
         "category": "",
         "documents": 3,
         "total_link_strength": 15,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:caldarelli:m",
@@ -1673,7 +1682,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 15,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:gastaldelli:a",
@@ -1682,7 +1691,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 15,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:marquez galera:a",
@@ -1691,7 +1700,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 15,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:navarron:c",
@@ -1700,7 +1709,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 15,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:ghirardini:e",
@@ -1709,7 +1718,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 15,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:carli:f",
@@ -1718,7 +1727,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 15,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:di vetta:f",
@@ -1727,7 +1736,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 15,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:damiani:f",
@@ -1736,7 +1745,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 15,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:finamore:f",
@@ -1745,7 +1754,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 15,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:raimondi:f",
@@ -1754,7 +1763,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 15,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:lopez atalaya:j",
@@ -1763,7 +1772,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 15,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:dada:l",
@@ -1772,7 +1781,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 15,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:rocchiccioli:s",
@@ -1781,7 +1790,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 15,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:fenizia:s",
@@ -1790,7 +1799,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 15,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:strettoi:e",
@@ -1799,7 +1808,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 14,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:cerri:e",
@@ -1808,7 +1817,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 14,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:ren:e",
@@ -1817,7 +1826,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 14,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:medici:g",
@@ -1826,7 +1835,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 14,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:zoccoli:g",
@@ -1835,7 +1844,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 14,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:mckew:j",
@@ -1844,7 +1853,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 14,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:de franceschi:m",
@@ -1853,7 +1862,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 14,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:butt:m",
@@ -1862,7 +1871,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 14,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:do:m",
@@ -1871,7 +1880,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 14,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:bartesaghi:r",
@@ -1880,7 +1889,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 14,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:rimondini:r",
@@ -1889,7 +1898,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 14,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:viggiano:r",
@@ -1898,7 +1907,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 14,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:trazzi:s",
@@ -1907,7 +1916,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 14,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:bastianini:s",
@@ -1916,7 +1925,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 14,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:martire:v",
@@ -1925,7 +1934,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 14,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:tonazzini:i",
@@ -1934,7 +1943,7 @@
         "category": "",
         "documents": 3,
         "total_link_strength": 13,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:biagi:l",
@@ -1952,7 +1961,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 13,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:meregalli:c",
@@ -1961,7 +1970,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 13,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:grilli:e",
@@ -1970,7 +1979,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 13,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:trabalzini:e",
@@ -1979,7 +1988,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 13,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:avezza:f",
@@ -1988,7 +1997,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 13,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:tozzi:f",
@@ -1997,7 +2006,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 13,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:chelini:g",
@@ -2006,7 +2015,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 13,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:cavaletti:g",
@@ -2015,7 +2024,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 13,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:arthur:j",
@@ -2024,7 +2033,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 13,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:tola:j",
@@ -2033,7 +2042,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 13,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:crippa:l",
@@ -2042,7 +2051,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 13,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:bossi:m",
@@ -2051,7 +2060,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 13,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:ceglia:n",
@@ -2060,7 +2069,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 13,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:oggioni:n",
@@ -2069,7 +2078,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 13,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:lombardi:r",
@@ -2078,7 +2087,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 13,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:carozzi:v",
@@ -2087,7 +2096,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 13,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:rodriguez menendez:v",
@@ -2096,7 +2105,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 13,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:sale:a",
@@ -2105,7 +2114,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 12,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:frijia:f",
@@ -2132,7 +2141,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 12,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:tancredi:r",
@@ -2141,7 +2150,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 12,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:cutrone:a",
@@ -2150,7 +2159,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 12,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:mazzoni:a",
@@ -2159,7 +2168,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 12,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:montalbano:a",
@@ -2168,7 +2177,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 12,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:laurino:a",
@@ -2177,7 +2186,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 12,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:chattopadhyaya:b",
@@ -2186,7 +2195,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 12,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:jahannault talignani:c",
@@ -2195,7 +2204,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 12,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:bosetti:c",
@@ -2204,7 +2213,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 12,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:golberg:d",
@@ -2213,7 +2222,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 12,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:baho:e",
@@ -2222,7 +2231,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 12,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:vaucher:e",
@@ -2231,7 +2240,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 12,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:dedola:f",
@@ -2240,7 +2249,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 12,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:ango:f",
@@ -2249,7 +2258,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 12,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:muratori:f",
@@ -2258,7 +2267,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 12,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:basta:g",
@@ -2267,7 +2276,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 12,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:di cristo:g",
@@ -2276,7 +2285,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 12,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:carpaneto:j",
@@ -2285,7 +2294,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 12,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:pesce:l",
@@ -2294,7 +2303,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 12,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:yamaguchi:m",
@@ -2303,7 +2312,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 12,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:groleau:m",
@@ -2312,7 +2321,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 12,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:lavertu jolin:m",
@@ -2321,7 +2330,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 12,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:gemmi:m",
@@ -2330,7 +2339,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 12,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:meneghetti:n",
@@ -2339,7 +2348,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 12,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:awad:p",
@@ -2348,7 +2357,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 12,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:chehrazi:p",
@@ -2357,7 +2366,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 12,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:del turco:s",
@@ -2366,7 +2375,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 12,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:dell oste:v",
@@ -2375,7 +2384,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 12,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:li:x",
@@ -2384,7 +2393,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 12,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:piegari:a",
@@ -2429,7 +2438,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 11,
-        "cluster": 1
+        "cluster": 0
       },
       {
         "id": "co:gemignani:a",
@@ -2438,7 +2447,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 11,
-        "cluster": 1
+        "cluster": 0
       },
       {
         "id": "co:ferrari:a",
@@ -2447,7 +2456,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 11,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:rocca:c",
@@ -2456,7 +2465,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 11,
-        "cluster": 1
+        "cluster": 0
       },
       {
         "id": "co:milano:c",
@@ -2465,7 +2474,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 11,
-        "cluster": 1
+        "cluster": 0
       },
       {
         "id": "co:pizzanelli:c",
@@ -2474,7 +2483,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 11,
-        "cluster": 1
+        "cluster": 0
       },
       {
         "id": "co:menicucci:d",
@@ -2483,7 +2492,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 11,
-        "cluster": 1
+        "cluster": 0
       },
       {
         "id": "co:marziali:e",
@@ -2492,7 +2501,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 11,
-        "cluster": 1
+        "cluster": 0
       },
       {
         "id": "co:giorgi:f",
@@ -2501,7 +2510,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 11,
-        "cluster": 1
+        "cluster": 0
       },
       {
         "id": "co:fornai:f",
@@ -2510,7 +2519,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 11,
-        "cluster": 1
+        "cluster": 0
       },
       {
         "id": "co:siciliano:g",
@@ -2519,7 +2528,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 11,
-        "cluster": 1
+        "cluster": 0
       },
       {
         "id": "co:bacci:g",
@@ -2528,7 +2537,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 11,
-        "cluster": 1
+        "cluster": 0
       },
       {
         "id": "co:tiberi:l",
@@ -2537,7 +2546,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 11,
-        "cluster": 1
+        "cluster": 0
       },
       {
         "id": "co:maestri:m",
@@ -2546,7 +2555,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 11,
-        "cluster": 1
+        "cluster": 0
       },
       {
         "id": "co:morganti:r",
@@ -2555,7 +2564,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 11,
-        "cluster": 1
+        "cluster": 0
       },
       {
         "id": "co:caputo:r",
@@ -2564,7 +2573,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 11,
-        "cluster": 1
+        "cluster": 0
       },
       {
         "id": "co:landini:s",
@@ -2573,7 +2582,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 11,
-        "cluster": 1
+        "cluster": 0
       },
       {
         "id": "co:bargiacchi:s",
@@ -2582,7 +2591,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 11,
-        "cluster": 1
+        "cluster": 0
       },
       {
         "id": "co:palazzo:v",
@@ -2591,7 +2600,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 11,
-        "cluster": 1
+        "cluster": 0
       },
       {
         "id": "co:blini:e",
@@ -2672,7 +2681,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 10,
-        "cluster": 3
+        "cluster": 2
       },
       {
         "id": "co:petretto:a",
@@ -2681,7 +2690,16 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 10,
-        "cluster": 2
+        "cluster": 1
+      },
+      {
+        "id": "co:quattrini:a",
+        "name": "Angelo Quattrini",
+        "type": "external",
+        "category": "",
+        "documents": 1,
+        "total_link_strength": 10,
+        "cluster": 1
       },
       {
         "id": "co:pucci:c",
@@ -2690,7 +2708,16 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 10,
-        "cluster": 2
+        "cluster": 1
+      },
+      {
+        "id": "co:bendotti:c",
+        "name": "Caterina Bendotti",
+        "type": "external",
+        "category": "",
+        "documents": 1,
+        "total_link_strength": 10,
+        "cluster": 1
       },
       {
         "id": "co:tapeinos:c",
@@ -2699,7 +2726,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 10,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:de pasquale:d",
@@ -2708,7 +2735,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 10,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:debellis:d",
@@ -2717,7 +2744,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 10,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:almici:e",
@@ -2726,7 +2753,34 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 10,
-        "cluster": 2
+        "cluster": 1
+      },
+      {
+        "id": "co:dina:g",
+        "name": "Giorgia Dina",
+        "type": "external",
+        "category": "",
+        "documents": 1,
+        "total_link_strength": 10,
+        "cluster": 1
+      },
+      {
+        "id": "co:nardo:g",
+        "name": "Giovanni Nardo",
+        "type": "external",
+        "category": "",
+        "documents": 1,
+        "total_link_strength": 10,
+        "cluster": 1
+      },
+      {
+        "id": "co:trolese:m",
+        "name": "Maria Chiara Trolese",
+        "type": "external",
+        "category": "",
+        "documents": 1,
+        "total_link_strength": 10,
+        "cluster": 1
       },
       {
         "id": "co:bartolucci:m",
@@ -2735,7 +2789,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 10,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:battaglini:m",
@@ -2744,7 +2798,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 10,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:iturrioz rodriguez:n",
@@ -2753,7 +2807,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 10,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:di leo:n",
@@ -2762,7 +2816,34 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 10,
-        "cluster": 2
+        "cluster": 1
+      },
+      {
+        "id": "co:riva:n",
+        "name": "Nilo Riva",
+        "type": "external",
+        "category": "",
+        "documents": 1,
+        "total_link_strength": 10,
+        "cluster": 1
+      },
+      {
+        "id": "co:shaw:p",
+        "name": "Pamela J. Shaw",
+        "type": "external",
+        "category": "",
+        "documents": 1,
+        "total_link_strength": 10,
+        "cluster": 1
+      },
+      {
+        "id": "co:heath:p",
+        "name": "Paul R. Heath",
+        "type": "external",
+        "category": "",
+        "documents": 1,
+        "total_link_strength": 10,
+        "cluster": 1
       },
       {
         "id": "co:cicchi:r",
@@ -2771,7 +2852,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 10,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:migliorin:s",
@@ -2780,7 +2861,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 10,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:sen:o",
@@ -2789,7 +2870,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 10,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:alais:d",
@@ -2816,7 +2897,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 9,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:poli:a",
@@ -2825,7 +2906,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 9,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:stoccoro:a",
@@ -2834,7 +2915,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 9,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:stefanov:a",
@@ -2843,7 +2924,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 9,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:luciani:c",
@@ -2852,7 +2933,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 9,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:moscuzza:f",
@@ -2861,7 +2942,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 9,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:vecchieschi:g",
@@ -2870,7 +2951,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 9,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:cecchini:g",
@@ -2879,7 +2960,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 9,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:adam:i",
@@ -2888,7 +2969,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 9,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:chicchi:l",
@@ -2897,7 +2978,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 9,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:locatelli:m",
@@ -2906,7 +2987,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 9,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:stevenson:n",
@@ -2915,7 +2996,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 9,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:koolen:n",
@@ -2924,7 +3005,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 9,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:ghirri:p",
@@ -2933,7 +3014,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 9,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:melani:r",
@@ -2942,7 +3023,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 9,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:livi:r",
@@ -2951,7 +3032,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 9,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:pieri:r",
@@ -2960,7 +3041,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 9,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:vanhatalo:s",
@@ -2969,7 +3050,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 9,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:morea:s",
@@ -2978,7 +3059,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 9,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:moscato:s",
@@ -2987,7 +3068,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 9,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:salvadori:s",
@@ -2996,7 +3077,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 9,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:ngo anh:t",
@@ -3005,7 +3086,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 9,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:rocca:v",
@@ -3014,7 +3095,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 9,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:filippeschi:c",
@@ -3023,7 +3104,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 8,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:gheri:c",
@@ -3068,7 +3149,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 8,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:grosso:a",
@@ -3104,7 +3185,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 8,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:santiago:c",
@@ -3113,7 +3194,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 8,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:likhtik:e",
@@ -3131,7 +3212,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 8,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:ottaviano:e",
@@ -3140,7 +3221,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 8,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:de masi:f",
@@ -3167,7 +3248,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 8,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:sgherri:g",
@@ -3176,7 +3257,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 8,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:concina:g",
@@ -3194,7 +3275,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 8,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:gordon:j",
@@ -3212,7 +3293,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 8,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:cambiaghi:m",
@@ -3230,7 +3311,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 8,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:labardi:m",
@@ -3239,7 +3320,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 8,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:cas:m",
@@ -3248,7 +3329,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 8,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:moscarelli:m",
@@ -3257,7 +3338,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 8,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:boyd:r",
@@ -3266,7 +3347,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 8,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:crespi:s",
@@ -3293,7 +3374,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 8,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:montagnini:a",
@@ -3302,7 +3383,7 @@
         "category": "",
         "documents": 3,
         "total_link_strength": 7,
-        "cluster": 3
+        "cluster": 2
       },
       {
         "id": "co:cecchini:m",
@@ -3311,7 +3392,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 7,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:gurioli:m",
@@ -3356,7 +3437,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 7,
-        "cluster": 3
+        "cluster": 2
       },
       {
         "id": "co:giannuzzi:c",
@@ -3365,7 +3446,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 7,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:tarli barbieri:c",
@@ -3383,7 +3464,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 7,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:cremisi:f",
@@ -3392,7 +3473,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 7,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:bolognini:f",
@@ -3410,7 +3491,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 7,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:virgili:g",
@@ -3437,7 +3518,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 7,
-        "cluster": 3
+        "cluster": 2
       },
       {
         "id": "co:fabozzi:m",
@@ -3446,7 +3527,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 7,
-        "cluster": 3
+        "cluster": 2
       },
       {
         "id": "co:varano:r",
@@ -3455,7 +3536,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 7,
-        "cluster": 3
+        "cluster": 2
       },
       {
         "id": "co:rizzi:r",
@@ -3464,7 +3545,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 7,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:mencucci:r",
@@ -3509,7 +3590,7 @@
         "category": "",
         "documents": 6,
         "total_link_strength": 6,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:poletti:m",
@@ -3518,7 +3599,7 @@
         "category": "",
         "documents": 3,
         "total_link_strength": 6,
-        "cluster": 1
+        "cluster": 0
       },
       {
         "id": "co:fornaciai:m",
@@ -3554,7 +3635,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 6,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:ho:h",
@@ -3590,7 +3671,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 6,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:consorti:a",
@@ -3599,7 +3680,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 6,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:galante:a",
@@ -3626,7 +3707,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 6,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:gargini:c",
@@ -3644,7 +3725,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 6,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:grassi:e",
@@ -3680,7 +3761,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 6,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:piano:i",
@@ -3707,7 +3788,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 6,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:maggi:m",
@@ -3725,16 +3806,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 6,
-        "cluster": 2
-      },
-      {
-        "id": "co:cecchi:r",
-        "name": "Roberta Cecchi",
-        "type": "external",
-        "category": "",
-        "documents": 1,
-        "total_link_strength": 6,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:pascale:r",
@@ -3743,7 +3815,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 6,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:bisti:s",
@@ -3761,7 +3833,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 6,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:begenisic:t",
@@ -3770,7 +3842,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 6,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:tonelli:a",
@@ -3797,7 +3869,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 5,
-        "cluster": 3
+        "cluster": 2
       },
       {
         "id": "co:napoletti:a",
@@ -3824,7 +3896,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 5,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:sytchkova:a",
@@ -3860,7 +3932,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 5,
-        "cluster": 3
+        "cluster": 2
       },
       {
         "id": "co:di marco:b",
@@ -3869,7 +3941,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 5,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:steinwurzel:c",
@@ -3878,7 +3950,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 5,
-        "cluster": 1
+        "cluster": 0
       },
       {
         "id": "co:marinelli:c",
@@ -3905,7 +3977,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 5,
-        "cluster": 3
+        "cluster": 2
       },
       {
         "id": "co:gallini:f",
@@ -3932,7 +4004,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 5,
-        "cluster": 3
+        "cluster": 2
       },
       {
         "id": "co:strigaro:g",
@@ -3941,7 +4013,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 5,
-        "cluster": 1
+        "cluster": 0
       },
       {
         "id": "co:amatori:g",
@@ -3950,7 +4022,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 5,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:salamone:g",
@@ -3959,7 +4031,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 5,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:merusi:i",
@@ -4004,7 +4076,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 5,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:grilli:m",
@@ -4049,7 +4121,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 5,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:criminisi:r",
@@ -4058,7 +4130,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 5,
-        "cluster": 3
+        "cluster": 2
       },
       {
         "id": "co:cantello:r",
@@ -4067,7 +4139,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 5,
-        "cluster": 1
+        "cluster": 0
       },
       {
         "id": "co:rizzo:s",
@@ -4103,7 +4175,7 @@
         "category": "",
         "documents": 2,
         "total_link_strength": 4,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:biondi:a",
@@ -4112,7 +4184,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 4,
-        "cluster": 3
+        "cluster": 2
       },
       {
         "id": "co:terrosi:a",
@@ -4160,6 +4232,15 @@
         "cluster": 0
       },
       {
+        "id": "co:razionale:a",
+        "name": "Armando Viviano Razionale",
+        "type": "external",
+        "category": "",
+        "documents": 1,
+        "total_link_strength": 4,
+        "cluster": 0
+      },
+      {
         "id": "co:scabia:a",
         "name": "Aurora Scabia",
         "type": "external",
@@ -4175,7 +4256,16 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 4,
-        "cluster": 1
+        "cluster": 0
+      },
+      {
+        "id": "co:aruanno:b",
+        "name": "Beatrice Aruanno",
+        "type": "external",
+        "category": "",
+        "documents": 1,
+        "total_link_strength": 4,
+        "cluster": 0
       },
       {
         "id": "co:falsini:b",
@@ -4238,7 +4328,25 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 4,
-        "cluster": 2
+        "cluster": 1
+      },
+      {
+        "id": "co:doricchi:f",
+        "name": "Fabrizio Doricchi",
+        "type": "external",
+        "category": "",
+        "documents": 1,
+        "total_link_strength": 4,
+        "cluster": 0
+      },
+      {
+        "id": "co:filippo:g",
+        "name": "Gasperini Filippo",
+        "type": "external",
+        "category": "",
+        "documents": 1,
+        "total_link_strength": 4,
+        "cluster": 0
       },
       {
         "id": "co:forth:g",
@@ -4274,7 +4382,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 4,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:roschi:l",
@@ -4283,7 +4391,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 4,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:cecchetti:l",
@@ -4301,7 +4409,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 4,
-        "cluster": 3
+        "cluster": 2
       },
       {
         "id": "co:giusti:m",
@@ -4328,7 +4436,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 4,
-        "cluster": 3
+        "cluster": 2
       },
       {
         "id": "co:avraamides:m",
@@ -4346,11 +4454,29 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 4,
-        "cluster": 1
+        "cluster": 0
       },
       {
         "id": "co:costagli:m",
         "name": "Mauro Costagli",
+        "type": "external",
+        "category": "",
+        "documents": 1,
+        "total_link_strength": 4,
+        "cluster": 0
+      },
+      {
+        "id": "co:pellegrino:m",
+        "name": "Michele Pellegrino",
+        "type": "external",
+        "category": "",
+        "documents": 1,
+        "total_link_strength": 4,
+        "cluster": 0
+      },
+      {
+        "id": "co:bordegoni:m",
+        "name": "Monica Bordegoni",
         "type": "external",
         "category": "",
         "documents": 1,
@@ -4382,7 +4508,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 4,
-        "cluster": 1
+        "cluster": 0
       },
       {
         "id": "co:avraam:s",
@@ -4427,7 +4553,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 4,
-        "cluster": 3
+        "cluster": 2
       },
       {
         "id": "co:branzi:v",
@@ -4445,7 +4571,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 4,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:martini:v",
@@ -4454,7 +4580,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 4,
-        "cluster": 1
+        "cluster": 3
       },
       {
         "id": "co:izard:v",
@@ -4490,7 +4616,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 3,
-        "cluster": 3
+        "cluster": 2
       },
       {
         "id": "co:piccini:c",
@@ -4508,7 +4634,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 3,
-        "cluster": 3
+        "cluster": 2
       },
       {
         "id": "co:brizzolara:d",
@@ -4562,7 +4688,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 3,
-        "cluster": 3
+        "cluster": 2
       },
       {
         "id": "co:sandini:g",
@@ -4580,7 +4706,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 3,
-        "cluster": 3
+        "cluster": 2
       },
       {
         "id": "co:lorenceau:j",
@@ -4607,7 +4733,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 3,
-        "cluster": 3
+        "cluster": 2
       },
       {
         "id": "co:szinte:m",
@@ -4616,7 +4742,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 3,
-        "cluster": 3
+        "cluster": 2
       },
       {
         "id": "co:conti:m",
@@ -4625,7 +4751,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 3,
-        "cluster": 3
+        "cluster": 2
       },
       {
         "id": "co:igliozzi:r",
@@ -4679,7 +4805,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 2,
-        "cluster": 2
+        "cluster": 1
       },
       {
         "id": "co:francisci:c",
@@ -4688,7 +4814,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 2,
-        "cluster": 3
+        "cluster": 2
       },
       {
         "id": "co:lunghi:c",
@@ -4706,7 +4832,7 @@
         "category": "",
         "documents": 1,
         "total_link_strength": 2,
-        "cluster": 1
+        "cluster": 0
       },
       {
         "id": "co:spinelli:d",
@@ -4743,145 +4869,19 @@
         "documents": 1,
         "total_link_strength": 2,
         "cluster": 0
-      },
-      {
-        "id": "co:lunardi:r",
-        "name": "Roy Lunardi",
-        "type": "external",
-        "category": "",
-        "documents": 1,
-        "total_link_strength": 2,
-        "cluster": 0
-      },
-      {
-        "id": "co:vanrullen:r",
-        "name": "Rufin VanRullen",
-        "type": "external",
-        "category": "",
-        "documents": 1,
-        "total_link_strength": 2,
-        "cluster": 1
-      },
-      {
-        "id": "co:baud bovy:g",
-        "name": "Gabriel Baud-Bovy",
-        "type": "external",
-        "category": "",
-        "documents": 1,
-        "total_link_strength": 1,
-        "cluster": 1
-      },
-      {
-        "id": "co:kagan:i",
-        "name": "Igor Kagan",
-        "type": "external",
-        "category": "",
-        "documents": 1,
-        "total_link_strength": 1,
-        "cluster": 1
-      },
-      {
-        "id": "co:agostini:r",
-        "name": "Rachele Agostini",
-        "type": "external",
-        "category": "",
-        "documents": 1,
-        "total_link_strength": 1,
-        "cluster": 3
-      },
-      {
-        "id": "co:punzi:g",
-        "name": "Giovanni Punzi",
-        "type": "external",
-        "category": "",
-        "documents": 2,
-        "total_link_strength": 0,
-        "cluster": 10
-      },
-      {
-        "id": "co:i:p",
-        "name": "Petrizzo I.",
-        "type": "external",
-        "category": "",
-        "documents": 2,
-        "total_link_strength": 0,
-        "cluster": 11
-      },
-      {
-        "id": "co:stella:a",
-        "name": "Alessandra Stella",
-        "type": "external",
-        "category": "",
-        "documents": 1,
-        "total_link_strength": 0,
-        "cluster": 12
-      },
-      {
-        "id": "co:b:a",
-        "name": "Aruanno B.",
-        "type": "external",
-        "category": "",
-        "documents": 1,
-        "total_link_strength": 0,
-        "cluster": 13
-      },
-      {
-        "id": "co:benedetti:d",
-        "name": "Daniele Benedetti",
-        "type": "external",
-        "category": "",
-        "documents": 1,
-        "total_link_strength": 0,
-        "cluster": 14
-      },
-      {
-        "id": "co:d:d",
-        "name": "De Luca D.",
-        "type": "external",
-        "category": "",
-        "documents": 1,
-        "total_link_strength": 0,
-        "cluster": 15
-      },
-      {
-        "id": "co:ciaramelli:e",
-        "name": "Elisa Ciaramelli",
-        "type": "external",
-        "category": "",
-        "documents": 1,
-        "total_link_strength": 0,
-        "cluster": 16
-      },
-      {
-        "id": "co:ladavas:e",
-        "name": "Elisabetta Ladavas",
-        "type": "external",
-        "category": "",
-        "documents": 1,
-        "total_link_strength": 0,
-        "cluster": 17
-      },
-      {
-        "id": "co:papini:e",
-        "name": "Ester M. Papini",
-        "type": "external",
-        "category": "",
-        "documents": 1,
-        "total_link_strength": 0,
-        "cluster": 18
       }
     ],
     "edges": [
       {
         "source": "co:burr:d",
         "target": "giovanni-anobile",
-        "count": 37,
+        "count": 38,
         "type": "coauthorship"
       },
       {
         "source": "giovanni-anobile",
         "target": "roberto-arrighi",
-        "count": 36,
+        "count": 37,
         "type": "coauthorship"
       },
       {
@@ -4899,7 +4899,13 @@
       {
         "source": "co:burr:d",
         "target": "co:cicchini:g",
-        "count": 23,
+        "count": 24,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:cicchini:g",
+        "target": "giovanni-anobile",
+        "count": 21,
         "type": "coauthorship"
       },
       {
@@ -4915,12 +4921,6 @@
         "type": "coauthorship"
       },
       {
-        "source": "co:cicchini:g",
-        "target": "giovanni-anobile",
-        "count": 19,
-        "type": "coauthorship"
-      },
-      {
         "source": "co:lupori:l",
         "target": "co:pizzorusso:t",
         "count": 19,
@@ -4929,13 +4929,13 @@
       {
         "source": "elisa-castaldi",
         "target": "roberto-arrighi",
-        "count": 18,
+        "count": 19,
         "type": "coauthorship"
       },
       {
         "source": "elisa-castaldi",
         "target": "giovanni-anobile",
-        "count": 17,
+        "count": 18,
         "type": "coauthorship"
       },
       {
@@ -4993,6 +4993,12 @@
         "type": "coauthorship"
       },
       {
+        "source": "co:petrizzo:i",
+        "target": "roberto-arrighi",
+        "count": 13,
+        "type": "coauthorship"
+      },
+      {
         "source": "co:pizzorusso:t",
         "target": "co:putignano:e",
         "count": 13,
@@ -5017,8 +5023,8 @@
         "type": "coauthorship"
       },
       {
-        "source": "co:petrizzo:i",
-        "target": "roberto-arrighi",
+        "source": "co:piazza:v",
+        "target": "giuseppe-devito",
         "count": 12,
         "type": "coauthorship"
       },
@@ -5031,12 +5037,6 @@
       {
         "source": "co:moscoso:p",
         "target": "giovanni-anobile",
-        "count": 11,
-        "type": "coauthorship"
-      },
-      {
-        "source": "co:piazza:v",
-        "target": "giuseppe-devito",
         "count": 11,
         "type": "coauthorship"
       },
@@ -5089,6 +5089,12 @@
         "type": "coauthorship"
       },
       {
+        "source": "co:petrizzo:i",
+        "target": "giovanni-anobile",
+        "count": 9,
+        "type": "coauthorship"
+      },
+      {
         "source": "co:putignano:e",
         "target": "co:sagona:g",
         "count": 9,
@@ -5109,6 +5115,12 @@
       {
         "source": "co:silvestri:l",
         "target": "co:vanzi:f",
+        "count": 9,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:tinelli:f",
+        "target": "giovanni-anobile",
         "count": 9,
         "type": "coauthorship"
       },
@@ -5173,12 +5185,6 @@
         "type": "coauthorship"
       },
       {
-        "source": "co:tinelli:f",
-        "target": "giovanni-anobile",
-        "count": 8,
-        "type": "coauthorship"
-      },
-      {
         "source": "co:tiso:n",
         "target": "co:turrini:l",
         "count": 8,
@@ -5211,12 +5217,6 @@
       {
         "source": "co:morrone:m",
         "target": "elisa-castaldi",
-        "count": 7,
-        "type": "coauthorship"
-      },
-      {
-        "source": "co:petrizzo:i",
-        "target": "giovanni-anobile",
         "count": 7,
         "type": "coauthorship"
       },
@@ -5727,6 +5727,18 @@
       {
         "source": "co:baroncelli:l",
         "target": "co:sagona:g",
+        "count": 4,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:bartoli:m",
+        "target": "co:tinelli:f",
+        "count": 4,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:bartoli:m",
+        "target": "giovanni-anobile",
         "count": 4,
         "type": "coauthorship"
       },
@@ -6295,6 +6307,12 @@
         "type": "coauthorship"
       },
       {
+        "source": "co:tinelli:f",
+        "target": "elisa-castaldi",
+        "count": 4,
+        "type": "coauthorship"
+      },
+      {
         "source": "co:totaro:v",
         "target": "raffaele-mazziotti",
         "count": 4,
@@ -6321,6 +6339,12 @@
       {
         "source": "alessandro-benedetto",
         "target": "co:poletti:m",
+        "count": 3,
+        "type": "coauthorship"
+      },
+      {
+        "source": "alessandro-benedetto",
+        "target": "roberto-arrighi",
         "count": 3,
         "type": "coauthorship"
       },
@@ -6423,18 +6447,6 @@
       {
         "source": "co:baroncelli:l",
         "target": "co:scaffei:e",
-        "count": 3,
-        "type": "coauthorship"
-      },
-      {
-        "source": "co:bartoli:m",
-        "target": "co:tinelli:f",
-        "count": 3,
-        "type": "coauthorship"
-      },
-      {
-        "source": "co:bartoli:m",
-        "target": "giovanni-anobile",
         "count": 3,
         "type": "coauthorship"
       },
@@ -7298,12 +7310,6 @@
       },
       {
         "source": "co:tinelli:f",
-        "target": "elisa-castaldi",
-        "count": 3,
-        "type": "coauthorship"
-      },
-      {
-        "source": "co:tinelli:f",
         "target": "roberto-arrighi",
         "count": 3,
         "type": "coauthorship"
@@ -7401,12 +7407,6 @@
       {
         "source": "alessandro-benedetto",
         "target": "raffaele-mazziotti",
-        "count": 2,
-        "type": "coauthorship"
-      },
-      {
-        "source": "alessandro-benedetto",
-        "target": "roberto-arrighi",
         "count": 2,
         "type": "coauthorship"
       },
@@ -8162,6 +8162,12 @@
       },
       {
         "source": "co:burr:d",
+        "target": "co:petrizzo:i",
+        "count": 2,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:burr:d",
         "target": "co:togoli:i",
         "count": 2,
         "type": "coauthorship"
@@ -8493,6 +8499,18 @@
       {
         "source": "co:carrara:f",
         "target": "co:verde:l",
+        "count": 2,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:cecchi:r",
+        "target": "co:piazza:v",
+        "count": 2,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:cecchi:r",
+        "target": "giuseppe-devito",
         "count": 2,
         "type": "coauthorship"
       },
@@ -9986,12 +10004,6 @@
       },
       {
         "source": "alessandro-benedetto",
-        "target": "co:baud bovy:g",
-        "count": 1,
-        "type": "coauthorship"
-      },
-      {
-        "source": "alessandro-benedetto",
         "target": "co:cantello:r",
         "count": 1,
         "type": "coauthorship"
@@ -10071,12 +10083,6 @@
       {
         "source": "alessandro-benedetto",
         "target": "co:jenks:s",
-        "count": 1,
-        "type": "coauthorship"
-      },
-      {
-        "source": "alessandro-benedetto",
-        "target": "co:kagan:i",
         "count": 1,
         "type": "coauthorship"
       },
@@ -10238,13 +10244,13 @@
       },
       {
         "source": "alessandro-benedetto",
-        "target": "co:vanrullen:r",
+        "target": "co:vecchieschi:g",
         "count": 1,
         "type": "coauthorship"
       },
       {
         "source": "alessandro-benedetto",
-        "target": "co:vecchieschi:g",
+        "target": "elisa-castaldi",
         "count": 1,
         "type": "coauthorship"
       },
@@ -10401,12 +10407,6 @@
       {
         "source": "co:aghakhanyan:g",
         "target": "roberto-arrighi",
-        "count": 1,
-        "type": "coauthorship"
-      },
-      {
-        "source": "co:agostini:r",
-        "target": "michela-delviva",
         "count": 1,
         "type": "coauthorship"
       },
@@ -10929,6 +10929,30 @@
       {
         "source": "co:arthur:j",
         "target": "raffaele-mazziotti",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:aruanno:b",
+        "target": "co:bordegoni:m",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:aruanno:b",
+        "target": "co:cicchini:g",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:aruanno:b",
+        "target": "co:razionale:a",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:aruanno:b",
+        "target": "giovanni-anobile",
         "count": 1,
         "type": "coauthorship"
       },
@@ -12038,6 +12062,12 @@
       },
       {
         "source": "co:bartoli:m",
+        "target": "co:filippo:g",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:bartoli:m",
         "target": "co:gori:m",
         "count": 1,
         "type": "coauthorship"
@@ -12057,6 +12087,12 @@
       {
         "source": "co:bartoli:m",
         "target": "co:tacchi:a",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:bartoli:m",
+        "target": "elisa-castaldi",
         "count": 1,
         "type": "coauthorship"
       },
@@ -12501,6 +12537,66 @@
       {
         "source": "co:begenisic:t",
         "target": "raffaele-mazziotti",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:bendotti:c",
+        "target": "co:cecchi:r",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:bendotti:c",
+        "target": "co:dina:g",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:bendotti:c",
+        "target": "co:heath:p",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:bendotti:c",
+        "target": "co:nardo:g",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:bendotti:c",
+        "target": "co:piazza:v",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:bendotti:c",
+        "target": "co:quattrini:a",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:bendotti:c",
+        "target": "co:riva:n",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:bendotti:c",
+        "target": "co:shaw:p",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:bendotti:c",
+        "target": "co:trolese:m",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:bendotti:c",
+        "target": "giuseppe-devito",
         "count": 1,
         "type": "coauthorship"
       },
@@ -13129,6 +13225,24 @@
         "type": "coauthorship"
       },
       {
+        "source": "co:bordegoni:m",
+        "target": "co:cicchini:g",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:bordegoni:m",
+        "target": "co:razionale:a",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:bordegoni:m",
+        "target": "giovanni-anobile",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
         "source": "co:borghi:e",
         "target": "co:cas:m",
         "count": 1,
@@ -13550,12 +13664,6 @@
       },
       {
         "source": "co:burr:d",
-        "target": "co:lunardi:r",
-        "count": 1,
-        "type": "coauthorship"
-      },
-      {
-        "source": "co:burr:d",
         "target": "co:maduli:g",
         "count": 1,
         "type": "coauthorship"
@@ -13599,12 +13707,6 @@
       {
         "source": "co:burr:d",
         "target": "co:pellicano:e",
-        "count": 1,
-        "type": "coauthorship"
-      },
-      {
-        "source": "co:burr:d",
-        "target": "co:petrizzo:i",
         "count": 1,
         "type": "coauthorship"
       },
@@ -15254,7 +15356,25 @@
       },
       {
         "source": "co:cecchi:r",
+        "target": "co:dina:g",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:cecchi:r",
+        "target": "co:heath:p",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:cecchi:r",
         "target": "co:luin:s",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:cecchi:r",
+        "target": "co:nardo:g",
         "count": 1,
         "type": "coauthorship"
       },
@@ -15266,7 +15386,19 @@
       },
       {
         "source": "co:cecchi:r",
-        "target": "co:piazza:v",
+        "target": "co:quattrini:a",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:cecchi:r",
+        "target": "co:riva:n",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:cecchi:r",
+        "target": "co:shaw:p",
         "count": 1,
         "type": "coauthorship"
       },
@@ -15278,7 +15410,7 @@
       },
       {
         "source": "co:cecchi:r",
-        "target": "giuseppe-devito",
+        "target": "co:trolese:m",
         "count": 1,
         "type": "coauthorship"
       },
@@ -16202,7 +16334,19 @@
       },
       {
         "source": "co:cicchini:g",
+        "target": "co:petrizzo:i",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:cicchini:g",
         "target": "co:pizzorusso:t",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:cicchini:g",
+        "target": "co:razionale:a",
         "count": 1,
         "type": "coauthorship"
       },
@@ -18277,6 +18421,54 @@
         "type": "coauthorship"
       },
       {
+        "source": "co:dina:g",
+        "target": "co:heath:p",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:dina:g",
+        "target": "co:nardo:g",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:dina:g",
+        "target": "co:piazza:v",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:dina:g",
+        "target": "co:quattrini:a",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:dina:g",
+        "target": "co:riva:n",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:dina:g",
+        "target": "co:shaw:p",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:dina:g",
+        "target": "co:trolese:m",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:dina:g",
+        "target": "giuseppe-devito",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
         "source": "co:ditano:s",
         "target": "co:pfanner:c",
         "count": 1,
@@ -18375,6 +18567,30 @@
       {
         "source": "co:don:s",
         "target": "co:masi:g",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:doricchi:f",
+        "target": "co:pellegrino:m",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:doricchi:f",
+        "target": "co:petrizzo:i",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:doricchi:f",
+        "target": "giovanni-anobile",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:doricchi:f",
+        "target": "roberto-arrighi",
         "count": 1,
         "type": "coauthorship"
       },
@@ -18831,6 +19047,24 @@
       {
         "source": "co:filippeschi:c",
         "target": "giuseppe-devito",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:filippo:g",
+        "target": "co:tinelli:f",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:filippo:g",
+        "target": "elisa-castaldi",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:filippo:g",
+        "target": "giovanni-anobile",
         "count": 1,
         "type": "coauthorship"
       },
@@ -20707,6 +20941,48 @@
         "type": "coauthorship"
       },
       {
+        "source": "co:heath:p",
+        "target": "co:nardo:g",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:heath:p",
+        "target": "co:piazza:v",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:heath:p",
+        "target": "co:quattrini:a",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:heath:p",
+        "target": "co:riva:n",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:heath:p",
+        "target": "co:shaw:p",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:heath:p",
+        "target": "co:trolese:m",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:heath:p",
+        "target": "giuseppe-devito",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
         "source": "co:ho:h",
         "target": "co:ranieri:g",
         "count": 1,
@@ -21355,12 +21631,6 @@
         "type": "coauthorship"
       },
       {
-        "source": "co:lozano soldevilla:d",
-        "target": "co:vanrullen:r",
-        "count": 1,
-        "type": "coauthorship"
-      },
-      {
         "source": "co:luciani:c",
         "target": "co:mazziotti:r",
         "count": 1,
@@ -21399,12 +21669,6 @@
       {
         "source": "co:luin:s",
         "target": "giuseppe-devito",
-        "count": 1,
-        "type": "coauthorship"
-      },
-      {
-        "source": "co:lunardi:r",
-        "target": "roberto-arrighi",
         "count": 1,
         "type": "coauthorship"
       },
@@ -23341,6 +23605,42 @@
         "type": "coauthorship"
       },
       {
+        "source": "co:nardo:g",
+        "target": "co:piazza:v",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:nardo:g",
+        "target": "co:quattrini:a",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:nardo:g",
+        "target": "co:riva:n",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:nardo:g",
+        "target": "co:shaw:p",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:nardo:g",
+        "target": "co:trolese:m",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:nardo:g",
+        "target": "giuseppe-devito",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
         "source": "co:navarron:c",
         "target": "co:pizzorusso:t",
         "count": 1,
@@ -23731,6 +24031,24 @@
         "type": "coauthorship"
       },
       {
+        "source": "co:pellegrino:m",
+        "target": "co:petrizzo:i",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:pellegrino:m",
+        "target": "giovanni-anobile",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:pellegrino:m",
+        "target": "roberto-arrighi",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
         "source": "co:pellicano:e",
         "target": "roberto-arrighi",
         "count": 1,
@@ -23846,7 +24164,19 @@
       },
       {
         "source": "co:piazza:v",
+        "target": "co:quattrini:a",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:piazza:v",
         "target": "co:ranasinghesagara:j",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:piazza:v",
+        "target": "co:riva:n",
         "count": 1,
         "type": "coauthorship"
       },
@@ -23859,6 +24189,18 @@
       {
         "source": "co:piazza:v",
         "target": "co:rodriguez menendez:v",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:piazza:v",
+        "target": "co:shaw:p",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:piazza:v",
+        "target": "co:trolese:m",
         "count": 1,
         "type": "coauthorship"
       },
@@ -24283,6 +24625,30 @@
         "type": "coauthorship"
       },
       {
+        "source": "co:quattrini:a",
+        "target": "co:riva:n",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:quattrini:a",
+        "target": "co:shaw:p",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:quattrini:a",
+        "target": "co:trolese:m",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:quattrini:a",
+        "target": "giuseppe-devito",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
         "source": "co:raimondi:f",
         "target": "co:rocchiccioli:s",
         "count": 1,
@@ -24333,6 +24699,12 @@
       {
         "source": "co:raspanti:a",
         "target": "raffaele-mazziotti",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:razionale:a",
+        "target": "giovanni-anobile",
         "count": 1,
         "type": "coauthorship"
       },
@@ -24477,6 +24849,24 @@
       {
         "source": "co:rimondini:r",
         "target": "raffaele-mazziotti",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:riva:n",
+        "target": "co:shaw:p",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:riva:n",
+        "target": "co:trolese:m",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:riva:n",
+        "target": "giuseppe-devito",
         "count": 1,
         "type": "coauthorship"
       },
@@ -24777,6 +25167,18 @@
       {
         "source": "co:sgherri:g",
         "target": "raffaele-mazziotti",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:shaw:p",
+        "target": "co:trolese:m",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:shaw:p",
+        "target": "giuseppe-devito",
         "count": 1,
         "type": "coauthorship"
       },
@@ -25153,6 +25555,12 @@
         "type": "coauthorship"
       },
       {
+        "source": "co:trolese:m",
+        "target": "giuseppe-devito",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
         "source": "co:van reeth:e",
         "target": "co:visocchi:e",
         "count": 1,
@@ -25246,7 +25654,7 @@
     "stats": {
       "lab_members": 9,
       "external_collaborators": 500,
-      "edges": 3395
+      "edges": 3463
     }
   }
 }

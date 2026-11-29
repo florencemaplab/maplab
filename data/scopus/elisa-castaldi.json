@@ -1,20 +1,20 @@
 {
   "slug": "elisa-castaldi",
   "name": "Elisa Castaldi",
-  "generated_at": "2026-11-28T11:46:45Z",
+  "generated_at": "2026-11-29T11:58:03Z",
   "source": "Scopus Search API for citation counts; shared BibTeX for keywords/coauthor counts",
   "metrics": {
     "scopus_author_id": "55660832000",
-    "citation_count": 982,
-    "cited_by_count": 982,
+    "citation_count": 991,
+    "cited_by_count": 991,
     "h_index": 16
   },
-  "publications_analyzed": 46,
+  "publications_analyzed": 47,
   "abstracts_found": 0,
   "keywords": [
     {
       "text": "numerosity",
-      "value": 46
+      "value": 48
     },
     {
       "text": "visual",
@@ -169,6 +169,18 @@
       "value": 5
     },
     {
+      "text": "late",
+      "value": 4
+    },
+    {
+      "text": "cortical",
+      "value": 4
+    },
+    {
+      "text": "symmetry",
+      "value": 4
+    },
+    {
       "text": "individuals",
       "value": 4
     },
@@ -219,28 +231,16 @@
     {
       "text": "memory",
       "value": 4
-    },
-    {
-      "text": "correlate",
-      "value": 4
-    },
-    {
-      "text": "sequences",
-      "value": 4
-    },
-    {
-      "text": "formal",
-      "value": 4
     }
   ],
   "coauthors": [
     {
       "name": "Roberto Arrighi",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Giovanni Anobile",
-      "count": 17
+      "count": 18
     },
     {
       "name": "David Charles Burr",
@@ -323,6 +323,10 @@
       "count": 4
     },
     {
+      "name": "Francesca Tinelli",
+      "count": 4
+    },
+    {
       "name": "Enrico Fainardi",
       "count": 3
     },
@@ -332,10 +336,6 @@
     },
     {
       "name": "Federico Capelli",
-      "count": 3
-    },
-    {
-      "name": "Francesca Tinelli",
       "count": 3
     },
     {
@@ -403,6 +403,10 @@
       "count": 2
     },
     {
+      "name": "Alessandro Benedetto",
+      "count": 1
+    },
+    {
       "name": "Luca Giannoni",
       "count": 1
     },
@@ -468,6 +472,14 @@
     },
     {
       "name": "Nicole Amanda Capialbi",
+      "count": 1
+    },
+    {
+      "name": "Gasperini Filippo",
+      "count": 1
+    },
+    {
+      "name": "Mariaelisa Bartoli",
       "count": 1
     },
     {
@@ -540,18 +552,6 @@
     },
     {
       "name": "L. Cinelli",
-      "count": 1
-    },
-    {
-      "name": "L. Biagi",
-      "count": 1
-    },
-    {
-      "name": "S. Rizzo",
-      "count": 1
-    },
-    {
-      "name": "F. Frijia",
       "count": 1
     }
   ]

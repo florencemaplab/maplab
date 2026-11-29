@@ -1,12 +1,12 @@
 {
   "slug": "giovanni-anobile",
   "name": "Giovanni Anobile",
-  "generated_at": "2026-11-28T11:46:45Z",
+  "generated_at": "2026-11-29T11:58:03Z",
   "source": "Scopus Search API for citation counts; shared BibTeX for keywords/coauthor counts",
   "metrics": {
     "scopus_author_id": "36466056200",
-    "citation_count": 2474,
-    "cited_by_count": 2474,
+    "citation_count": 2480,
+    "cited_by_count": 2480,
     "h_index": 25
   },
   "publications_analyzed": 71,
@@ -236,19 +236,19 @@
   "coauthors": [
     {
       "name": "David Charles Burr",
-      "count": 37
+      "count": 38
     },
     {
       "name": "Roberto Arrighi",
-      "count": 36
+      "count": 37
     },
     {
       "name": "Guido Marco Cicchini",
-      "count": 19
+      "count": 21
     },
     {
       "name": "Elisa Castaldi",
-      "count": 17
+      "count": 18
     },
     {
       "name": "Paula Andrea Maldonado Moscoso",
@@ -256,14 +256,14 @@
     },
     {
       "name": "Francesca Tinelli",
-      "count": 8
-    },
-    {
-      "name": "Marco Turi",
-      "count": 7
+      "count": 9
     },
     {
       "name": "Irene Petrizzo",
+      "count": 9
+    },
+    {
+      "name": "Marco Turi",
       "count": 7
     },
     {
@@ -280,7 +280,7 @@
     },
     {
       "name": "Mariaelisa Bartoli",
-      "count": 3
+      "count": 4
     },
     {
       "name": "Maria Concetta Morrone",
@@ -327,10 +327,6 @@
       "count": 2
     },
     {
-      "name": "Petrizzo I.",
-      "count": 2
-    },
-    {
       "name": "Elvio Blini",
       "count": 2
     },
@@ -371,7 +367,15 @@
       "count": 1
     },
     {
-      "name": "Aruanno B.",
+      "name": "Beatrice Aruanno",
+      "count": 1
+    },
+    {
+      "name": "Armando Viviano Razionale",
+      "count": 1
+    },
+    {
+      "name": "Monica Bordegoni",
       "count": 1
     },
     {
@@ -380,10 +384,6 @@
     },
     {
       "name": "Massimo Gurioli",
-      "count": 1
-    },
-    {
-      "name": "Castaldi E.",
       "count": 1
     },
     {
@@ -403,7 +403,19 @@
       "count": 1
     },
     {
+      "name": "Gasperini Filippo",
+      "count": 1
+    },
+    {
       "name": "Paolo Marchesini",
+      "count": 1
+    },
+    {
+      "name": "Michele Pellegrino",
+      "count": 1
+    },
+    {
+      "name": "Fabrizio Doricchi",
       "count": 1
     },
     {

@@ -1,7 +1,7 @@
 {
   "slug": "alessandro-benedetto",
   "name": "Alessandro Benedetto",
-  "generated_at": "2026-11-28T11:46:45Z",
+  "generated_at": "2026-11-29T11:58:03Z",
   "source": "Scopus Search API for citation counts; shared BibTeX for keywords/coauthor counts",
   "metrics": {
     "scopus_author_id": "57189371872",
@@ -9,7 +9,7 @@
     "cited_by_count": 441,
     "h_index": 12
   },
-  "publications_analyzed": 26,
+  "publications_analyzed": 27,
   "abstracts_found": 0,
   "keywords": [
     {
@@ -58,6 +58,14 @@
     },
     {
       "text": "sensory",
+      "value": 4
+    },
+    {
+      "text": "numerosity",
+      "value": 4
+    },
+    {
+      "text": "cortical",
       "value": 4
     },
     {
@@ -133,6 +141,34 @@
       "value": 3
     },
     {
+      "text": "late cortical",
+      "value": 3
+    },
+    {
+      "text": "cortical dynamics",
+      "value": 3
+    },
+    {
+      "text": "dynamics mediate",
+      "value": 3
+    },
+    {
+      "text": "mediate numerosity",
+      "value": 3
+    },
+    {
+      "text": "numerosity illusions",
+      "value": 3
+    },
+    {
+      "text": "illusions induced",
+      "value": 3
+    },
+    {
+      "text": "induced symmetry",
+      "value": 3
+    },
+    {
       "text": "altered cortical",
       "value": 3
     },
@@ -195,42 +231,6 @@
     {
       "text": "optimal feature",
       "value": 3
-    },
-    {
-      "text": "feature encoding",
-      "value": 3
-    },
-    {
-      "text": "encoding early",
-      "value": 3
-    },
-    {
-      "text": "early vision",
-      "value": 3
-    },
-    {
-      "text": "visual discrimination",
-      "value": 3
-    },
-    {
-      "text": "discrimination differs",
-      "value": 3
-    },
-    {
-      "text": "differs foveola",
-      "value": 3
-    },
-    {
-      "text": "foveola perifovea",
-      "value": 3
-    },
-    {
-      "text": "perifovea combined",
-      "value": 3
-    },
-    {
-      "text": "combined behavioral",
-      "value": 3
     }
   ],
   "coauthors": [
@@ -241,6 +241,10 @@
     {
       "name": "David Charles Burr",
       "count": 5
+    },
+    {
+      "name": "Roberto Arrighi",
+      "count": 3
     },
     {
       "name": "Martina Poletti",
@@ -260,10 +264,6 @@
     },
     {
       "name": "Giovanni Anobile",
-      "count": 2
-    },
-    {
-      "name": "Roberto Arrighi",
       "count": 2
     },
     {
@@ -312,6 +312,10 @@
     },
     {
       "name": "Egle Casavecchia",
+      "count": 1
+    },
+    {
+      "name": "Elisa Castaldi",
       "count": 1
     },
     {

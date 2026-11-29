@@ -1,20 +1,20 @@
 {
   "slug": "roberto-arrighi",
   "name": "Roberto Arrighi",
-  "generated_at": "2026-11-28T11:46:45Z",
+  "generated_at": "2026-11-29T11:58:03Z",
   "source": "Scopus Search API for citation counts; shared BibTeX for keywords/coauthor counts",
   "metrics": {
     "scopus_author_id": "8870558800",
-    "citation_count": 1895,
-    "cited_by_count": 1895,
+    "citation_count": 1899,
+    "cited_by_count": 1899,
     "h_index": 25
   },
-  "publications_analyzed": 78,
+  "publications_analyzed": 79,
   "abstracts_found": 0,
   "keywords": [
     {
       "text": "numerosity",
-      "value": 62
+      "value": 64
     },
     {
       "text": "adaptation",
@@ -145,6 +145,10 @@
       "value": 6
     },
     {
+      "text": "induced",
+      "value": 6
+    },
+    {
       "text": "color",
       "value": 6
     },
@@ -227,16 +231,12 @@
     {
       "text": "numerical representation",
       "value": 5
-    },
-    {
-      "text": "representation action",
-      "value": 5
     }
   ],
   "coauthors": [
     {
       "name": "Giovanni Anobile",
-      "count": 36
+      "count": 37
     },
     {
       "name": "David Charles Burr",
@@ -244,11 +244,11 @@
     },
     {
       "name": "Elisa Castaldi",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Irene Petrizzo",
-      "count": 12
+      "count": 13
     },
     {
       "name": "Paula Andrea Maldonado Moscoso",
@@ -295,6 +295,10 @@
       "count": 4
     },
     {
+      "name": "Alessandro Benedetto",
+      "count": 3
+    },
+    {
       "name": "Serena Castellotti",
       "count": 3
     },
@@ -309,10 +313,6 @@
     {
       "name": "A. M. Piegari",
       "count": 3
-    },
-    {
-      "name": "Alessandro Benedetto",
-      "count": 2
     },
     {
       "name": "Massimo Gurioli",
@@ -411,7 +411,11 @@
       "count": 1
     },
     {
-      "name": "Petrizzo I.",
+      "name": "Michele Pellegrino",
+      "count": 1
+    },
+    {
+      "name": "Fabrizio Doricchi",
       "count": 1
     },
     {
@@ -548,10 +552,6 @@
     },
     {
       "name": "Giovanni Giacomelli",
-      "count": 1
-    },
-    {
-      "name": "Roberto Volpe",
       "count": 1
     }
   ]
