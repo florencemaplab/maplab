@@ -4882,8 +4882,8 @@
         "cluster": 5
       },
       {
-        "id": "co:l:t",
-        "name": "Turrini L.",
+        "id": "co:unknown:u",
+        "name": "Unknown",
         "type": "external",
         "category": "",
         "documents": 1,
@@ -21471,12 +21471,6 @@
         "type": "coauthorship"
       },
       {
-        "source": "co:l:t",
-        "target": "giuseppe-devito",
-        "count": 1,
-        "type": "coauthorship"
-      },
-      {
         "source": "co:labardi:m",
         "target": "co:marino:a",
         "count": 1,
@@ -25972,6 +25966,12 @@
       },
       {
         "source": "co:trolese:m",
+        "target": "giuseppe-devito",
+        "count": 1,
+        "type": "coauthorship"
+      },
+      {
+        "source": "co:unknown:u",
         "target": "giuseppe-devito",
         "count": 1,
         "type": "coauthorship"
