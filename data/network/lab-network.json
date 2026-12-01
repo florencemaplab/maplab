@@ -170,8 +170,8 @@
         "name": "Giuseppe de Vito",
         "type": "lab",
         "category": "faculty",
-        "documents": 38,
-        "total_link_strength": 263,
+        "documents": 37,
+        "total_link_strength": 262,
         "cluster": 4
       },
       {
@@ -4880,15 +4880,6 @@
         "documents": 1,
         "total_link_strength": 1,
         "cluster": 5
-      },
-      {
-        "id": "co:unknown:u",
-        "name": "Unknown",
-        "type": "external",
-        "category": "",
-        "documents": 1,
-        "total_link_strength": 1,
-        "cluster": 4
       }
     ],
     "edges": [
@@ -25971,12 +25962,6 @@
         "type": "coauthorship"
       },
       {
-        "source": "co:unknown:u",
-        "target": "giuseppe-devito",
-        "count": 1,
-        "type": "coauthorship"
-      },
-      {
         "source": "co:van reeth:e",
         "target": "co:visocchi:e",
         "count": 1,
@@ -26099,8 +26084,8 @@
     ],
     "stats": {
       "lab_members": 9,
-      "external_collaborators": 520,
-      "edges": 3534
+      "external_collaborators": 519,
+      "edges": 3533
     }
   }
 }

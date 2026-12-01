@@ -1,60 +1,48 @@
 {
   "slug": "giuseppe-devito",
   "name": "Giuseppe de Vito",
-  "generated_at": "2026-11-30T13:43:19Z",
+  "generated_at": "2026-12-01T21:06:37Z",
   "source": "Scopus Search API for citation counts; shared BibTeX for keywords/coauthor counts",
   "metrics": {
     "scopus_author_id": "55547668700",
-    "citation_count": 1052,
-    "cited_by_count": 1052,
+    "citation_count": 1042,
+    "cited_by_count": 1042,
     "h_index": 20
   },
-  "publications_analyzed": 40,
+  "publications_analyzed": 39,
   "abstracts_found": 0,
   "keywords": [
-    {
-      "text": "zebrafish",
-      "value": 25
-    },
     {
       "text": "imaging",
       "value": 24
     },
     {
-      "text": "two-photon",
-      "value": 19
+      "text": "zebrafish",
+      "value": 23
     },
     {
       "text": "microscopy",
       "value": 18
     },
     {
+      "text": "two-photon",
+      "value": 17
+    },
+    {
       "text": "light-sheet",
       "value": 16
-    },
-    {
-      "text": "functional",
-      "value": 13
-    },
-    {
-      "text": "brain",
-      "value": 13
     },
     {
       "text": "stimulation",
       "value": 13
     },
     {
-      "text": "zebrafish brain",
-      "value": 10
+      "text": "functional",
+      "value": 11
     },
     {
-      "text": "all-optical",
-      "value": 9
-    },
-    {
-      "text": "connectivity",
-      "value": 9
+      "text": "brain",
+      "value": 11
     },
     {
       "text": "activity",
@@ -93,12 +81,16 @@
       "value": 8
     },
     {
-      "text": "two-photon all-optical",
+      "text": "zebrafish brain",
       "value": 8
     },
     {
-      "text": "brain functional",
-      "value": 8
+      "text": "all-optical",
+      "value": 7
+    },
+    {
+      "text": "connectivity",
+      "value": 7
     },
     {
       "text": "neuronal",
@@ -153,19 +145,11 @@
       "value": 6
     },
     {
-      "text": "dissecting zebrafish",
+      "text": "two-photon all-optical",
       "value": 6
     },
     {
-      "text": "functional connectivity",
-      "value": 6
-    },
-    {
-      "text": "connectivity two-photon",
-      "value": 6
-    },
-    {
-      "text": "all-optical electrophysiology",
+      "text": "brain functional",
       "value": 6
     },
     {
@@ -175,14 +159,6 @@
     {
       "text": "awake mice",
       "value": 6
-    },
-    {
-      "text": "dissecting",
-      "value": 5
-    },
-    {
-      "text": "electrophysiology",
-      "value": 5
     },
     {
       "text": "awake",
@@ -231,6 +207,30 @@
     {
       "text": "stem cells",
       "value": 5
+    },
+    {
+      "text": "spatiotemporal",
+      "value": 4
+    },
+    {
+      "text": "larval",
+      "value": 4
+    },
+    {
+      "text": "dissection",
+      "value": 4
+    },
+    {
+      "text": "fast",
+      "value": 4
+    },
+    {
+      "text": "volumetric",
+      "value": 4
+    },
+    {
+      "text": "characterization",
+      "value": 4
     }
   ],
   "coauthors": [
@@ -369,10 +369,6 @@
     {
       "name": "Carlo Filippeschi",
       "count": 2
-    },
-    {
-      "name": "Unknown",
-      "count": 1
     },
     {
       "name": "Lorenzo Roschi",
@@ -552,6 +548,10 @@
     },
     {
       "name": "Virginia Rodriguez-Menendez",
+      "count": 1
+    },
+    {
+      "name": "Federica Avezza",
       "count": 1
     }
   ]
