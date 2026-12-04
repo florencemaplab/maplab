@@ -1,12 +1,12 @@
 {
   "slug": "raffaele-mazziotti",
   "name": "Raffaele Mazziotti",
-  "generated_at": "2026-12-03T02:19:12Z",
+  "generated_at": "2026-12-04T04:19:25Z",
   "source": "Scopus Search API for citation counts; shared BibTeX for keywords/coauthor counts",
   "metrics": {
     "scopus_author_id": "57110486800",
-    "citation_count": 901,
-    "cited_by_count": 901,
+    "citation_count": 903,
+    "cited_by_count": 903,
     "h_index": 17
   },
   "publications_analyzed": 42,

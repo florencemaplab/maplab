@@ -1,12 +1,12 @@
 {
   "slug": "serena-castellotti",
   "name": "Serena Castellotti",
-  "generated_at": "2026-12-03T02:19:12Z",
+  "generated_at": "2026-12-04T04:19:25Z",
   "source": "Scopus Search API for citation counts; shared BibTeX for keywords/coauthor counts",
   "metrics": {
     "scopus_author_id": "57205731708",
-    "citation_count": 335,
-    "cited_by_count": 335,
+    "citation_count": 336,
+    "cited_by_count": 336,
     "h_index": 8
   },
   "publications_analyzed": 20,
