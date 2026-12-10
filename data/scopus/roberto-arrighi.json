@@ -1,12 +1,12 @@
 {
   "slug": "roberto-arrighi",
   "name": "Roberto Arrighi",
-  "generated_at": "2026-12-09T16:46:39Z",
+  "generated_at": "2026-12-10T18:12:47Z",
   "source": "Scopus Search API for citation counts; shared BibTeX for keywords/coauthor counts",
   "metrics": {
     "scopus_author_id": "8870558800",
-    "citation_count": 1901,
-    "cited_by_count": 1901,
+    "citation_count": 1903,
+    "cited_by_count": 1903,
     "h_index": 25
   },
   "publications_analyzed": 79,
