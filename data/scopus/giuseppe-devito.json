@@ -1,12 +1,12 @@
 {
   "slug": "giuseppe-devito",
   "name": "Giuseppe de Vito",
-  "generated_at": "2026-12-10T18:12:47Z",
+  "generated_at": "2026-12-11T19:35:56Z",
   "source": "Scopus Search API for citation counts; shared BibTeX for keywords/coauthor counts",
   "metrics": {
     "scopus_author_id": "55547668700",
-    "citation_count": 1043,
-    "cited_by_count": 1043,
+    "citation_count": 1045,
+    "cited_by_count": 1045,
     "h_index": 20
   },
   "publications_analyzed": 39,
