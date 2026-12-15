@@ -1,12 +1,12 @@
 {
   "slug": "michela-delviva",
   "name": "Maria Michela Del Viva",
-  "generated_at": "2026-12-14T19:18:06Z",
+  "generated_at": "2026-12-15T23:09:03Z",
   "source": "Scopus Search API for citation counts; shared BibTeX for keywords/coauthor counts",
   "metrics": {
     "scopus_author_id": "8750278400",
-    "citation_count": 948,
-    "cited_by_count": 948,
+    "citation_count": 951,
+    "cited_by_count": 951,
     "h_index": 14
   },
   "publications_analyzed": 34,

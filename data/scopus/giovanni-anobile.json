@@ -1,12 +1,12 @@
 {
   "slug": "giovanni-anobile",
   "name": "Giovanni Anobile",
-  "generated_at": "2026-12-14T19:18:06Z",
+  "generated_at": "2026-12-15T23:09:03Z",
   "source": "Scopus Search API for citation counts; shared BibTeX for keywords/coauthor counts",
   "metrics": {
     "scopus_author_id": "36466056200",
-    "citation_count": 2497,
-    "cited_by_count": 2497,
+    "citation_count": 2498,
+    "cited_by_count": 2498,
     "h_index": 25
   },
   "publications_analyzed": 71,
